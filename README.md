@@ -3,9 +3,9 @@
 **Configuration-driven data and schema validation for data migrations and data engineering.**
 
 [![CI](https://github.com/anandtopu/data-validation-framework/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/anandtopu/data-validation-framework/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/dvf-framework)](https://pypi.org/project/dvf-framework/)
+[![Release](https://img.shields.io/github/v/release/anandtopu/data-validation-framework)](https://github.com/anandtopu/data-validation-framework/releases)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
-[![Docs](https://github.com/anandtopu/data-validation-framework/actions/workflows/docs.yml/badge.svg)](https://anandtopu.github.io/data-validation-framework/)
+[![Docs](https://github.com/anandtopu/data-validation-framework/actions/workflows/docs.yml/badge.svg)](docs/)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/anandtopu/data-validation-framework/badge)](https://scorecard.dev/viewer/?uri=github.com/anandtopu/data-validation-framework)
 
 `dvf` validates schemas and data quality, reconciles source and target datasets at scale, and produces detailed, auditable reports. It is built for migration projects (SAP, on-premise databases to cloud warehouses, SQL to NoSQL) and for data engineering pipelines (PySpark, Databricks, Parquet, Avro, JSON, CSV).
@@ -175,3 +175,8 @@ The default `nox` sessions run lint, type checks, and tests. See [CONTRIBUTING.m
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+## Related projects
+
+- [synthgen](https://github.com/anandtopu/synthgen-synthic-data): synthetic data for Databricks pipelines
+- [MetricMesh](https://github.com/anandtopu/metricmesh): time-series anomaly detection
